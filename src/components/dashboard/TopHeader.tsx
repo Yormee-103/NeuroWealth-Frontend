@@ -25,7 +25,8 @@ export default function TopHeader() {
     <header
       className="
         fixed top-0 right-0 left-0
-        md:left-64
+        sm:left-14  /* clear collapsed tablet sidebar rail (56px) — must match Sidebar/DashboardShell */
+        lg:left-64  /* clear full desktop sidebar (256px) — must match Sidebar/DashboardShell */
         h-16 z-20
         bg-app-bg/80 backdrop-blur-sm
         border-b border-surface-border
